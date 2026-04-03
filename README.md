@@ -89,7 +89,7 @@ We use modern technologies to build future-ready products:
 🌐 Website:   [aplifyweb.com](#) *(coming soon)*  
 📷 Instagram: [@aplifyweb](https://www.instagram.com/aplifyweb/)  
 💼 LinkedIn:  [AplifyWeb](#)  
-📬 Email:     aplifyweb@gmail.com
+📬 Email:     aplifywebofficial@gmail.com
 
 ---
 
